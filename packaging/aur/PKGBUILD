@@ -14,7 +14,7 @@ sha256sums=('e817123f1aa39d89c73013261d02e63b46b213cf50b657dd2ccab2ceb5daa909')
 prepare() {
   cd "$pkgname-$pkgver"
   export GOPATH="$srcdir/gopath"
-  go mod download
+  go mod download -modcacherw
 }
 
 build() {
